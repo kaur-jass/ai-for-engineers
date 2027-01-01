@@ -1,1 +1,1 @@
-my_function()
+plt.show()
