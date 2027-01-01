@@ -90,3 +90,79 @@ print(output)
 
 
 #Loops
+for i in range(5):
+    print(i)
+
+for i in range(0, 10, 2):
+    print(i)
+
+
+
+#Data Structures  - Lists, Dictionaries, Tuples, Sets
+
+
+#1. List - store multiple values in a single variable, ordered, mutable, allows duplicates and can get data using index 
+
+age = 25
+has_license = False
+my_list = ["Alice", 25, age, True, has_license]
+name = my_list[0]
+age = my_list[1]
+has_license = my_list[-1]
+
+print(name)
+print(age)
+print(has_license)
+
+my_list[0] = "Dave"
+my_list.append("Alice")
+print(my_list)
+my_list.remove("Alice")
+print(my_list)
+my_list.insert(1, "Alice")
+print(my_list)
+
+
+#Dictionaries  - Key value pairs to retrieve data
+person = {
+    "name": "Alice",
+    "age": 25,
+    "has_license": True
+}
+
+print(person["name"])
+print(person["age"])
+print(person["has_license"])
+
+person["name"] = "Dave"
+print(person)
+
+person["city"] = "New York"
+print(person)
+
+del person["age"]
+print(person)
+
+#Tuples - ordered, immutable, allows duplicates, can get data using index
+my_tuple = ("Alice", 25, True)
+print(my_tuple)
+print(my_tuple[0])
+print(my_tuple[1])
+print(my_tuple[2])
+
+
+#Sets - unordered, mutable, no duplicates, cannot get data using index
+
+empty_set = set()
+
+numbers = {1, 2, 3, 4, 5}
+print(numbers)
+
+fruits = set(["apple", "banana", "cherry"])
+print(fruits)
+
+scores = {90, 85, 92, 88, 95, 90}
+unique_score = set(scores)
+print(unique_score)
+
+
